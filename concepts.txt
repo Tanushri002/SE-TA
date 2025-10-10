@@ -1,0 +1,5 @@
+"## Git Concepts"
+"1.Commit:snapshot of code."
+"1.Branch:parallel development."
+"2.Branch:parallel development."
+"3.Merge:combining work from branches."
